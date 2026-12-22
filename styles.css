@@ -379,6 +379,27 @@ body.menu-open .site-header {
   line-height: 1;
 }
 
+.brand--full {
+  display: inline-flex;
+}
+
+.brand__full-logo {
+  display: block;
+  height: 56px;
+  width: auto;
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, .5)) drop-shadow(0 0 12px rgba(201, 161, 90, .16));
+  animation: logo-float 6s ease-in-out infinite;
+  transition: filter .4s;
+}
+
+.brand:hover .brand__full-logo {
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, .55)) drop-shadow(0 0 18px rgba(201, 161, 90, .32));
+}
+
+.brand--footer .brand__full-logo {
+  height: 52px;
+}
+
 .brand__seal {
   display: grid;
   place-items: center;
@@ -3088,6 +3109,10 @@ body.menu-open .menu-button span:last-child {
 
   .brand__seal--logo {
     width: 46px;
+    height: 46px;
+  }
+
+  .brand__full-logo {
     height: 46px;
   }
 
