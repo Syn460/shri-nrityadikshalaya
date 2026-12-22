@@ -399,12 +399,13 @@ body.menu-open .site-header {
 }
 
 .brand__seal--logo {
-  width: 50px;
-  height: 50px;
-  padding: 7px;
-  overflow: hidden;
-  border-color: rgba(201, 161, 90, .38);
-  background: radial-gradient(circle, rgba(201, 161, 90, .12), transparent 70%);
+  width: 58px;
+  height: 58px;
+  padding: 0;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: none;
 }
 
 .brand__seal--logo img {
@@ -412,17 +413,18 @@ body.menu-open .site-header {
   width: 100%;
   height: 100%;
   object-fit: contain;
-  filter: drop-shadow(0 0 5px rgba(201, 161, 90, .25));
-  transition: transform .8s var(--ease);
+  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, .5)) drop-shadow(0 0 10px rgba(201, 161, 90, .16));
+  animation: logo-float 6s ease-in-out infinite;
+  transition: filter .4s;
 }
 
 .brand:hover .brand__seal--logo {
   transform: none;
-  background: rgba(201, 161, 90, .12);
+  background: none;
 }
 
 .brand:hover .brand__seal--logo img {
-  transform: scale(1.07);
+  filter: drop-shadow(0 8px 14px rgba(0, 0, 0, .55)) drop-shadow(0 0 16px rgba(201, 161, 90, .3));
 }
 
 .brand__text {
@@ -2298,6 +2300,7 @@ body.menu-open .menu-button span:last-child {
   width: 76%;
   height: auto;
   filter: drop-shadow(0 0 24px rgba(201, 161, 90, .28));
+  animation: logo-float 7s ease-in-out infinite;
 }
 
 .meet__logo-ring {
@@ -2718,6 +2721,11 @@ body.menu-open .menu-button span:last-child {
   font-size: .92rem;
 }
 
+.brand--footer .brand__seal--logo {
+  width: 46px;
+  height: 46px;
+}
+
 .site-footer__line {
   margin: 0;
   font-family: var(--serif);
@@ -2862,6 +2870,11 @@ body.menu-open .menu-button span:last-child {
 @keyframes stage-ripple {
   0% { opacity: .5; transform: translateX(-50%) scale(.7); }
   100% { opacity: 0; transform: translateX(-50%) scale(1.7); }
+}
+
+@keyframes logo-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
 }
 
 
@@ -3071,6 +3084,11 @@ body.menu-open .menu-button span:last-child {
     width: 38px;
     height: 38px;
     font-size: .9rem;
+  }
+
+  .brand__seal--logo {
+    width: 46px;
+    height: 46px;
   }
 
   .brand__text > span {
