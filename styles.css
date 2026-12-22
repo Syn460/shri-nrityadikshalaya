@@ -385,7 +385,7 @@ body.menu-open .site-header {
 
 .brand__full-logo {
   display: block;
-  height: 56px;
+  height: 64px;
   width: auto;
   filter: drop-shadow(0 6px 12px rgba(0, 0, 0, .5)) drop-shadow(0 0 12px rgba(201, 161, 90, .16));
   animation: logo-float 6s ease-in-out infinite;
@@ -397,7 +397,7 @@ body.menu-open .site-header {
 }
 
 .brand--footer .brand__full-logo {
-  height: 52px;
+  height: 56px;
 }
 
 .brand__seal {
@@ -773,7 +773,7 @@ body.menu-open .menu-button span:last-child {
   font-size: clamp(.92rem, 1.15vw, 1.06rem);
   font-weight: 300;
   line-height: 1.85;
-  color: rgba(242, 230, 210, .7);
+  color: rgba(242, 230, 210, .78);
 }
 
 .hero__actions {
@@ -914,6 +914,28 @@ body.menu-open .menu-button span:last-child {
   color: rgba(242, 230, 210, .38);
 }
 
+.journey__skip {
+  position: absolute;
+  top: 6rem;
+  right: var(--gutter);
+  z-index: 5;
+  display: none;
+  padding-bottom: .3rem;
+  border-bottom: 1px solid rgba(201, 161, 90, .35);
+  font-family: var(--sans);
+  font-size: .5rem;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: rgba(242, 230, 210, .6);
+  transition: color .3s, border-color .3s;
+}
+
+.journey__skip:hover {
+  color: var(--gold-bright);
+  border-color: var(--gold);
+}
+
 .scene {
   --local: .5;
   position: absolute;
@@ -1004,7 +1026,7 @@ body.menu-open .menu-button span:last-child {
   font-size: clamp(.9rem, 1.1vw, 1.02rem);
   font-weight: 300;
   line-height: 1.85;
-  color: rgba(242, 230, 210, .65);
+  color: rgba(242, 230, 210, .72);
 }
 
 .scene__bol {
@@ -2370,7 +2392,7 @@ body.menu-open .menu-button span:last-child {
   font-size: .95rem;
   font-weight: 300;
   line-height: 1.85;
-  color: rgba(242, 230, 210, .66);
+  color: rgba(242, 230, 210, .74);
 }
 
 .meet__lineage {
@@ -2631,6 +2653,101 @@ body.menu-open .menu-button span:last-child {
 }
 
 /* =========================================================
+   Classes
+   ========================================================= */
+
+.classes {
+  padding: clamp(5rem, 10vw, 8rem) var(--gutter);
+  background: linear-gradient(180deg, var(--parchment), var(--parchment-deep));
+  color: var(--text);
+}
+
+.classes__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto clamp(2.5rem, 5vw, 4rem);
+}
+
+.classes__head h2 {
+  margin: .9rem 0 0;
+  font-family: var(--serif);
+  font-size: clamp(2.8rem, 6vw, 5.4rem);
+  font-weight: 400;
+  line-height: .94;
+  letter-spacing: -.03em;
+}
+
+.classes__head h2 em {
+  color: var(--maroon);
+}
+
+.classes__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  max-width: 1200px;
+  margin: 0 auto;
+  border: 1px solid rgba(36, 23, 19, .16);
+  background: rgba(36, 23, 19, .16);
+}
+
+.class-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 220px;
+  padding: clamp(1.4rem, 3vw, 2.4rem);
+  background: var(--parchment);
+  transition: background .4s;
+}
+
+.class-card:hover {
+  background: var(--parchment-light);
+}
+
+.class-card__num {
+  font-family: var(--sans);
+  font-size: .56rem;
+  letter-spacing: .26em;
+  color: var(--maroon);
+}
+
+.class-card h3 {
+  margin: 1.1rem 0 .8rem;
+  font-family: var(--serif);
+  font-size: clamp(1.9rem, 3.2vw, 2.7rem);
+  font-weight: 400;
+  line-height: 1;
+}
+
+.class-card p {
+  margin: auto 0 0;
+  font-family: var(--sans);
+  font-size: .9rem;
+  font-weight: 300;
+  line-height: 1.8;
+  color: #6b5747;
+}
+
+.classes__note {
+  max-width: 1200px;
+  margin: 1.6rem auto 0;
+  font-family: var(--sans);
+  font-size: .75rem;
+  font-weight: 300;
+  letter-spacing: .04em;
+  color: #5f4c3e;
+}
+
+.classes__note a {
+  color: var(--maroon);
+  text-underline-offset: .25em;
+}
+
+/* =========================================================
    Invitation
    ========================================================= */
 
@@ -2697,12 +2814,43 @@ body.menu-open .menu-button span:last-child {
   font-size: .96rem;
   font-weight: 300;
   line-height: 1.85;
-  color: rgba(242, 230, 210, .68);
+  color: rgba(242, 230, 210, .76);
 }
 
 .invitation .button {
   position: relative;
   z-index: 1;
+}
+
+.invitation__actions {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .8rem;
+}
+
+.invitation__contact-line {
+  position: relative;
+  z-index: 1;
+  margin: 1.2rem 0 0;
+  font-family: var(--sans);
+  font-size: .72rem;
+  letter-spacing: .12em;
+}
+
+.invitation__contact-line a {
+  color: rgba(242, 230, 210, .62);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(201, 161, 90, .3);
+  padding-bottom: .2rem;
+  transition: color .3s, border-color .3s;
+}
+
+.invitation__contact-line a:hover {
+  color: var(--gold-bright);
+  border-color: var(--gold);
 }
 
 .invitation__note {
@@ -2987,6 +3135,11 @@ body.menu-open .menu-button span:last-child {
     top: 5.5rem;
   }
 
+  .journey__skip {
+    top: 5.35rem;
+    display: inline-block;
+  }
+
 
   .scene {
     grid-template-columns: 1fr;
@@ -3083,6 +3236,14 @@ body.menu-open .menu-button span:last-child {
     grid-template-columns: 1fr;
   }
 
+  .classes__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .class-card {
+    min-height: 0;
+  }
+
   .pillar,
   .pillar:first-child {
     padding: 2rem 0;
@@ -3113,7 +3274,7 @@ body.menu-open .menu-button span:last-child {
   }
 
   .brand__full-logo {
-    height: 46px;
+    height: 50px;
   }
 
   .brand__text > span {
@@ -3169,7 +3330,7 @@ body.menu-open .menu-button span:last-child {
   }
 
   .journey {
-    height: 660vh;
+    height: 620vh;
   }
 
   .journey__meta {
@@ -3432,6 +3593,37 @@ body.menu-open .menu-button span:last-child {
 
   .journey__progress {
     bottom: 1.1rem;
+  }
+}
+
+/* =========================================================
+   Contrast and forced colors
+   ========================================================= */
+
+@media (prefers-contrast: more) {
+  .hero__lead,
+  .scene__copy p,
+  .meet__lead,
+  .invitation__lead,
+  .gurukul__copy p,
+  .pillar p,
+  .class-card p {
+    color: currentColor;
+  }
+
+  .button--ghost,
+  .header-cta,
+  .lang-switch,
+  .meet__frame,
+  .journey__progress span {
+    border-color: currentColor;
+  }
+}
+
+@media (forced-colors: active) {
+  .cursor,
+  .grain {
+    display: none !important;
   }
 }
 

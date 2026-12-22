@@ -3,14 +3,53 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types snd">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types snd">
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#1a100d">
   <title>Shri Nrityadikshalaya · Kathak Gurukul</title>
   <meta name="description" content="Shri Nrityadikshalaya is a Kathak gurukul rooted in rhythm, story and the guru-shishya tradition. Walk the journey from first bell to stage.">
+  <link rel="canonical" href="https://syn460.github.io/shri-nrityadikshalaya/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shri Nrityadikshalaya · Kathak Gurukul">
+  <meta property="og:description" content="A Kathak gurukul rooted in rhythm, story and the guru-shishya tradition.">
+  <meta property="og:url" content="https://syn460.github.io/shri-nrityadikshalaya/">
+  <meta property="og:image" content="https://syn460.github.io/shri-nrityadikshalaya/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shri Nrityadikshalaya · Kathak Gurukul">
+  <meta name="twitter:description" content="A Kathak gurukul rooted in rhythm, story and the guru-shishya tradition.">
+  <meta name="twitter:image" content="https://syn460.github.io/shri-nrityadikshalaya/assets/og-image.jpg">
   <link rel="stylesheet" href="fonts.css">
   <link rel="icon" type="image/png" href="assets/logo-emblem-main.png">
   <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "DanceSchool",
+      "name": "Shri Nrityadikshalaya",
+      "alternateName": "Shri Nritya Dikshalaya",
+      "url": "https://syn460.github.io/shri-nrityadikshalaya/",
+      "logo": "https://syn460.github.io/shri-nrityadikshalaya/assets/logo-main.png",
+      "image": "https://syn460.github.io/shri-nrityadikshalaya/assets/tushi-portrait.jpg",
+      "telephone": "+91-9748043306",
+      "email": "tushinritya@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Vill Konchowki, PO+PS Bishnupur",
+        "addressLocality": "Bishnupur",
+        "addressRegion": "West Bengal",
+        "postalCode": "743503",
+        "addressCountry": "IN"
+      },
+      "sameAs": ["https://www.facebook.com/profile.php?id=61559847671553"],
+      "employee": {
+        "@type": "Person",
+        "name": "Tushi Naskar",
+        "jobTitle": "Main Kathak Trainer"
+      }
+    }
+  </script>
 </head>
 <body class="is-loading">
 
@@ -22,10 +61,7 @@
   </div>
 
   <noscript>
-    <style>
-      .loader { display: none !important; }
-      body { overflow: auto !important; }
-    </style>
+    <link rel="stylesheet" href="no-js.css">
   </noscript>
 
   <!-- Shared illustration vocabulary -->
@@ -271,16 +307,16 @@
       <a href="#gurukul">The Gurukul</a>
       <a href="#begin">Begin</a>
       <div class="lang-switch lang-switch--nav" role="group" aria-label="Language">
-        <button type="button" data-lang="en" class="is-active">EN</button>
-        <button type="button" data-lang="hi" lang="hi">हिं</button>
-        <button type="button" data-lang="bn" lang="bn">বাং</button>
+        <button type="button" data-lang="en" class="is-active" aria-label="English">EN</button>
+        <button type="button" data-lang="hi" lang="hi" aria-label="Hindi">हिं</button>
+        <button type="button" data-lang="bn" lang="bn" aria-label="Bengali">বাং</button>
       </div>
     </nav>
 
     <div class="lang-switch lang-switch--header" role="group" aria-label="Language">
-      <button type="button" data-lang="en" class="is-active">EN</button>
-      <button type="button" data-lang="hi" lang="hi">हिं</button>
-      <button type="button" data-lang="bn" lang="bn">বাং</button>
+      <button type="button" data-lang="en" class="is-active" aria-label="English">EN</button>
+      <button type="button" data-lang="hi" lang="hi" aria-label="Hindi">हिं</button>
+      <button type="button" data-lang="bn" lang="bn" aria-label="Bengali">বাং</button>
     </div>
 
     <a class="header-cta" href="#begin">Visit us</a>
@@ -326,6 +362,8 @@
           <span>A dancer's becoming</span>
           <span>Scroll slowly</span>
         </div>
+
+        <a class="journey__skip" href="#meet">Skip story</a>
 
         <article class="scene scene--finding is-active" data-scene="0">
           <div class="scene__art" aria-hidden="true">
@@ -584,12 +622,42 @@
       </div>
     </section>
 
+    <section class="classes reveal" id="classes">
+      <div class="classes__head">
+        <p class="eyebrow eyebrow--dark">Classes</p>
+        <h2>Three rooms.<br><em>One path.</em></h2>
+      </div>
+      <div class="classes__grid">
+        <article class="class-card">
+          <span class="class-card__num">01</span>
+          <h3>Foundation</h3>
+          <p>Tatkar, posture, mudra, and the first compositions.</p>
+        </article>
+        <article class="class-card">
+          <span class="class-card__num">02</span>
+          <h3>Abhyas</h3>
+          <p>Laya, padhant, abhinaya, and longer pieces.</p>
+        </article>
+        <article class="class-card">
+          <span class="class-card__num">03</span>
+          <h3>Stage</h3>
+          <p>Repertoire, improvisation, and performance.</p>
+        </article>
+      </div>
+      <p class="classes__note">Batch timings, fees, and trial classes: call or WhatsApp <a href="tel:+919748043306">+91 97480 43306</a>.</p>
+    </section>
+
     <section class="invitation reveal" id="begin">
       <div class="invitation__arch" aria-hidden="true"></div>
       <p class="eyebrow"><span></span>The door is open<span></span></p>
       <h2>Come, put on<br><em>the bells.</em></h2>
       <p class="invitation__lead">Classes, performances, and workshops in the Kathak tradition. The first step is simply showing up.</p>
-      <a class="button button--solid" href="https://www.facebook.com/search/top?q=shri%20nrityadikshalaya" target="_blank" rel="noopener noreferrer">Find us on Facebook</a>
+      <div class="invitation__actions">
+        <a class="button button--solid invitation__facebook" href="https://www.facebook.com/profile.php?id=61559847671553" target="_blank" rel="noopener noreferrer">Find us on Facebook</a>
+        <a class="button button--ghost invitation__call" href="tel:+919748043306">Call</a>
+        <a class="button button--ghost" href="https://wa.me/919748043306" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+      <p class="invitation__contact-line"><a href="mailto:tushinritya@gmail.com">tushinritya@gmail.com</a></p>
       <span class="invitation__note">No experience needed · Only curiosity</span>
     </section>
   </main>
