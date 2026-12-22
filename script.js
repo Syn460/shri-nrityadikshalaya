@@ -236,7 +236,7 @@ const pathCopy = {
     'hero.ctaGurukul': 'Enter the gurukul',
     'journey.meta1': 'The path, in seven steps',
     'journey.meta2': 'Scroll to follow',
-    'journey.hint': 'Scroll down for more details',
+    'journey.hint': 'Keep scrolling',
     'story.1.title': 'A sound she <em>cannot name</em>',
     'story.1.body': 'A girl finds a string of bells. No name, no taal, no step. She only knows that when they move, something in her answers. The path begins here: knowing nothing.',
     'story.2.title': 'The first <em>yes</em>',
@@ -271,7 +271,7 @@ const pathCopy = {
     'hero.ctaGurukul': 'गुरुकुल में आएँ',
     'journey.meta1': 'सात चरणों की यात्रा',
     'journey.meta2': 'चलने के लिए स्क्रॉल करें',
-    'journey.hint': 'और जानने के लिए नीचे स्क्रॉल करें',
+    'journey.hint': 'स्क्रॉल करते रहें',
     'story.1.title': 'एक आवाज़, <em>जिसका नाम नहीं</em>',
     'story.1.body': 'एक लड़की को घंटियों की एक माला मिलती है। न नाम, न ताल, न क़दम। वह बस जानती है कि जब वे हिलती हैं, उसके भीतर कुछ जवाब देता है। यात्रा यहीं शुरू होती है: कुछ न जानते हुए।',
     'story.2.title': 'पहला <em>हाँ</em>',
@@ -306,7 +306,7 @@ const pathCopy = {
     'hero.ctaGurukul': 'গুরুকুলে আসুন',
     'journey.meta1': 'সাত ধাপের পথ',
     'journey.meta2': 'চলতে স্ক্রল করুন',
-    'journey.hint': 'আরও জানতে নিচে স্ক্রল করুন',
+    'journey.hint': 'স্ক্রল করতে থাকুন',
     'story.1.title': 'এক সুর, <em>যার নাম জানে না</em>',
     'story.1.body': 'এক মেয়ে ঘণ্টার মালা পায়। নাম নেই, তাল নেই, পদক্ষেপ নেই। সে শুধু জানে, ওগুলো নড়লে তার ভিতরে কিছু সাড়া দেয়। পথ এখানেই শুরু: কিছু না জেনে।',
     'story.2.title': 'প্রথম <em>হ্যাঁ</em>',
@@ -621,33 +621,22 @@ const journey = document.querySelector('.journey');
 const scenes = Array.from(document.querySelectorAll('.scene'));
 const progressTicks = Array.from(document.querySelectorAll('.journey__progress span'));
 const scrollHint = document.getElementById('scrollHint');
-const scrollHintClose = document.getElementById('scrollHintClose');
 
-let hintShown = false;
-let hintDismissed = false;
 let hintTimer = null;
 
 function hideScrollHint() {
   if (!scrollHint) return;
   scrollHint.classList.remove('is-visible');
-  scrollHint.inert = true;
-  window.clearTimeout(hintTimer);
 }
 
-function showScrollHint() {
-  if (!scrollHint || hintShown || hintDismissed) return;
-  hintShown = true;
-  scrollHint.classList.add('is-visible');
-  scrollHint.inert = false;
+function scheduleScrollHint(progress) {
+  if (!scrollHint) return;
   window.clearTimeout(hintTimer);
-  hintTimer = window.setTimeout(hideScrollHint, 5200);
-}
-
-if (scrollHintClose) {
-  scrollHintClose.addEventListener('click', () => {
-    hintDismissed = true;
-    hideScrollHint();
-  });
+  hideScrollHint();
+  if (progress <= .002 || progress >= .985) return;
+  hintTimer = window.setTimeout(() => {
+    scrollHint.classList.add('is-visible');
+  }, 1400);
 }
 
 let scrollQueued = false;
@@ -675,8 +664,7 @@ function updateOnScroll() {
       tick.classList.toggle('is-active', index <= current);
     });
 
-    if (progress > .08) hideScrollHint();
-    else if (progress > .004) showScrollHint();
+    scheduleScrollHint(progress);
   }
 
   scrollQueued = false;

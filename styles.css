@@ -1993,20 +1993,19 @@ body.menu-open .menu-button span:last-child {
   align-items: center;
   gap: .75rem;
   max-width: calc(100vw - 2rem);
-  padding: .68rem .7rem .68rem .9rem;
-  border: 1px solid rgba(201, 161, 90, .38);
-  background: rgba(18, 11, 9, .9);
-  color: var(--parchment);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: rgba(242, 230, 210, .58);
   font-family: var(--sans);
-  font-size: .52rem;
-  letter-spacing: .18em;
+  font-size: .5rem;
+  letter-spacing: .24em;
   text-transform: uppercase;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, .8);
   opacity: 0;
   visibility: hidden;
-  transform: translate(-50%, 14px);
-  transition: opacity .5s var(--ease), transform .5s var(--ease), visibility .5s;
-  -webkit-backdrop-filter: blur(12px);
-  backdrop-filter: blur(12px);
+  transform: translate(-50%, 10px);
+  transition: opacity .7s var(--ease), transform .7s var(--ease), visibility .7s;
 }
 
 .scroll-hint.is-visible {
