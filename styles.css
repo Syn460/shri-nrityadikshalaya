@@ -1984,81 +1984,6 @@ body.menu-open .menu-button span:last-child {
   transform: scaleY(1.8);
 }
 
-.scroll-hint {
-  position: absolute;
-  bottom: 4.4rem;
-  left: 50%;
-  z-index: 6;
-  display: none;
-  align-items: center;
-  gap: .75rem;
-  max-width: calc(100vw - 2rem);
-  padding: 0;
-  border: 0;
-  background: transparent;
-  color: rgba(242, 230, 210, .58);
-  font-family: var(--sans);
-  font-size: .5rem;
-  letter-spacing: .24em;
-  text-transform: uppercase;
-  text-shadow: 0 2px 14px rgba(0, 0, 0, .8);
-  opacity: 0;
-  visibility: hidden;
-  transform: translate(-50%, 10px);
-  transition: opacity .7s var(--ease), transform .7s var(--ease), visibility .7s;
-}
-
-.scroll-hint.is-visible {
-  opacity: 1;
-  visibility: visible;
-  transform: translate(-50%, 0);
-}
-
-.scroll-hint__arrow {
-  position: relative;
-  width: 13px;
-  height: 24px;
-  flex: 0 0 auto;
-  background: linear-gradient(var(--gold), var(--gold)) center / 1px 100% no-repeat;
-}
-
-.scroll-hint__arrow::after {
-  content: "";
-  position: absolute;
-  bottom: 0;
-  left: 2px;
-  width: 7px;
-  height: 7px;
-  border-right: 1px solid var(--gold);
-  border-bottom: 1px solid var(--gold);
-  transform: rotate(45deg);
-  animation: hint-arrow 1.7s ease-in-out infinite;
-}
-
-.scroll-hint__text {
-  white-space: nowrap;
-}
-
-.scroll-hint__close {
-  display: grid;
-  place-items: center;
-  width: 26px;
-  height: 26px;
-  flex: 0 0 auto;
-  padding: 0;
-  border: 1px solid rgba(242, 230, 210, .18);
-  background: transparent;
-  color: rgba(242, 230, 210, .65);
-  font-size: 1rem;
-  line-height: 1;
-  cursor: pointer;
-}
-
-.scroll-hint__close:hover {
-  border-color: var(--gold);
-  color: var(--gold-bright);
-}
-
 /* =========================================================
    Quote
    ========================================================= */
@@ -2939,10 +2864,6 @@ body.menu-open .menu-button span:last-child {
   100% { opacity: 0; transform: translateX(-50%) scale(1.7); }
 }
 
-@keyframes hint-arrow {
-  0%, 100% { transform: translateY(0) rotate(45deg); opacity: .45; }
-  50% { transform: translateY(5px) rotate(45deg); opacity: 1; }
-}
 
 /* =========================================================
    Responsive
@@ -3032,9 +2953,6 @@ body.menu-open .menu-button span:last-child {
     top: 5.5rem;
   }
 
-  .scroll-hint {
-    display: flex;
-  }
 
   .scene {
     grid-template-columns: 1fr;
@@ -3337,11 +3255,6 @@ body.menu-open .menu-button span:last-child {
     width: 58vw;
   }
 
-  .scroll-hint {
-    bottom: 3.8rem;
-    font-size: .48rem;
-    letter-spacing: .14em;
-  }
 
   .quote {
     padding-top: 6rem;

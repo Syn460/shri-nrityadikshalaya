@@ -236,7 +236,6 @@ const pathCopy = {
     'hero.ctaGurukul': 'Enter the gurukul',
     'journey.meta1': 'The path, in seven steps',
     'journey.meta2': 'Scroll to follow',
-    'journey.hint': 'Keep scrolling',
     'story.1.title': 'A sound she <em>cannot name</em>',
     'story.1.body': 'A girl finds a string of bells. No name, no taal, no step. She only knows that when they move, something in her answers. The path begins here: knowing nothing.',
     'story.2.title': 'The first <em>yes</em>',
@@ -271,7 +270,6 @@ const pathCopy = {
     'hero.ctaGurukul': 'गुरुकुल में आएँ',
     'journey.meta1': 'सात चरणों की यात्रा',
     'journey.meta2': 'चलने के लिए स्क्रॉल करें',
-    'journey.hint': 'स्क्रॉल करते रहें',
     'story.1.title': 'एक आवाज़, <em>जिसका नाम नहीं</em>',
     'story.1.body': 'एक लड़की को घंटियों की एक माला मिलती है। न नाम, न ताल, न क़दम। वह बस जानती है कि जब वे हिलती हैं, उसके भीतर कुछ जवाब देता है। यात्रा यहीं शुरू होती है: कुछ न जानते हुए।',
     'story.2.title': 'पहला <em>हाँ</em>',
@@ -306,7 +304,6 @@ const pathCopy = {
     'hero.ctaGurukul': 'গুরুকুলে আসুন',
     'journey.meta1': 'সাত ধাপের পথ',
     'journey.meta2': 'চলতে স্ক্রল করুন',
-    'journey.hint': 'স্ক্রল করতে থাকুন',
     'story.1.title': 'এক সুর, <em>যার নাম জানে না</em>',
     'story.1.body': 'এক মেয়ে ঘণ্টার মালা পায়। নাম নেই, তাল নেই, পদক্ষেপ নেই। সে শুধু জানে, ওগুলো নড়লে তার ভিতরে কিছু সাড়া দেয়। পথ এখানেই শুরু: কিছু না জেনে।',
     'story.2.title': 'প্রথম <em>হ্যাঁ</em>',
@@ -369,7 +366,6 @@ const i18nBindings = [
   { sel: '.hero__form', key: 'hero.form' },
   { sel: '.journey__meta span:nth-child(1)', key: 'journey.meta1' },
   { sel: '.journey__meta span:nth-child(2)', key: 'journey.meta2' },
-  { sel: '.scroll-hint__text', key: 'journey.hint' },
   { sel: '.meet__caption span:nth-child(1)', key: 'meet.caption1' },
   { sel: '.meet__caption span:nth-child(2)', key: 'meet.caption2' },
   { sel: '.meet__copy .eyebrow', key: 'meet.role' },
@@ -620,25 +616,6 @@ const siteNav = document.getElementById('siteNav');
 const journey = document.querySelector('.journey');
 const scenes = Array.from(document.querySelectorAll('.scene'));
 const progressTicks = Array.from(document.querySelectorAll('.journey__progress span'));
-const scrollHint = document.getElementById('scrollHint');
-
-let hintTimer = null;
-
-function hideScrollHint() {
-  if (!scrollHint) return;
-  scrollHint.classList.remove('is-visible');
-}
-
-function scheduleScrollHint(progress) {
-  if (!scrollHint) return;
-  window.clearTimeout(hintTimer);
-  hideScrollHint();
-  if (progress <= .002 || progress >= .985) return;
-  hintTimer = window.setTimeout(() => {
-    scrollHint.classList.add('is-visible');
-  }, 1400);
-}
-
 let scrollQueued = false;
 
 function updateOnScroll() {
@@ -664,7 +641,6 @@ function updateOnScroll() {
       tick.classList.toggle('is-active', index <= current);
     });
 
-    scheduleScrollHint(progress);
   }
 
   scrollQueued = false;
