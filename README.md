@@ -27,7 +27,7 @@ English is the default. Hindi and Bengali are available from the header switcher
 
 ## Deployment
 
-Live site: https://syn460.github.io/shri-nrityadikshalaya/
+Live site: https://shrinrityadikshalaya.com/
 
 GitHub Pages serves the `main` branch. `_headers` is ignored by GitHub Pages; the meta CSP in `index.html` still applies. Netlify or Cloudflare Pages can apply the full header set.
 

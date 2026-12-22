@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://syn460.github.io/shri-nrityadikshalaya/sitemap.xml
+Sitemap: https://shrinrityadikshalaya.com/sitemap.xml
