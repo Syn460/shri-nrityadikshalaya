@@ -247,19 +247,19 @@ const pathCopy = {
     'journey.meta2': 'Scroll to follow',
     'journey.skip': 'Skip story',
     'story.1.title': 'A melody she <em>cannot name</em>',
-    'story.1.body': 'Without knowing the future, she loves Kathak. She wants to bind her life to a melody — she does not know its name, its taal, or the road ahead. She only knows that it fills her. The walk begins here.',
+    'story.1.body': 'Without knowing the future, she loves Kathak. She wants to bind her life to a melody - she does not know its name, its taal, or the road ahead. She only knows that it fills her. The walk begins here.',
     'story.2.title': 'The <em>ghungroo</em>',
-    'story.2.body': 'In search of that melody she finds a cluster of bells. Together they make a sound; apart they do not. She strings them on a cord. The bells on her feet begin to tell stories. She falls in love with dance, with drama, with speaking through movement — and slowly becomes a traveller on the dancer’s path.',
+    'story.2.body': 'In search of that melody she finds a cluster of bells. Together they make a sound; apart they do not. She strings them on a cord. The bells on her feet begin to tell stories. She falls in love with dance, with drama, with speaking through movement - and slowly becomes a traveller on the dancer’s path.',
     'story.3.title': 'The first <em>taal</em>',
     'story.3.body': 'She learns to hold the ghungroo with reverence. But how do the feet keep time? Rhythm needs a taal. Slowly she tries to tame the bells to the tabla’s bols. And then...',
     'story.4.title': 'The <em>meeting</em>',
-    'story.4.body': 'She meets her guru. Her love for the bells finds discipline. Under her guru’s teaching the ghungroo rings in order, and what she wants to say she learns to speak through the rhythm of her feet. A hard sadhana begins. She learns there is no shortcut to the summit — only a long, tireless walk.',
+    'story.4.body': 'She meets her guru. Her love for the bells finds discipline. Under her guru’s teaching the ghungroo rings in order, and what she wants to say she learns to speak through the rhythm of her feet. A hard sadhana begins. She learns there is no shortcut to the summit - only a long, tireless walk.',
     'story.5.title': 'Years of <em>riyaz</em>',
     'story.5.body': 'Year after year in the dance room. She sleeps with the thought of dance and wakes to the same bells. The mind is kept under curfew, yet she does not give up. The body asks for rest, yet the riyaz does not stop. The goal is fixed: to reach the place of honour in the world of dance, where her ghungroo will sound its success.',
     'story.6.title': 'The guru&rsquo;s <em>grace</em>',
-    'story.6.body': 'She looks at her guru and is shaped by her good teaching. With honesty, art becomes the tagline of her sadhana. The guru’s name is enough. From her guru she learns every step — and how to turn endlessly in the circle of dance. Then she steps out to spread the joy of living inside that circle.',
+    'story.6.body': 'She looks at her guru and is shaped by her good teaching. With honesty, art becomes the tagline of her sadhana. The guru’s name is enough. From her guru she learns every step - and how to turn endlessly in the circle of dance. Then she steps out to spread the joy of living inside that circle.',
     'story.7.title': 'Tushi <em>Naskar</em>',
-    'story.7.body': 'Tushi Naskar. Kathak dancer. Founder and teacher at Shri Nrityadikshalaya. She does not only teach dance — she shapes her students as sadhaks of dance. She wants every small child in the world to find in dance the stuff of life. Do not dance for dance alone; become a flag of living, and carry the news of a new age.',
+    'story.7.body': 'Tushi Naskar. Kathak dancer. Founder and teacher at Shri Nrityadikshalaya. She does not only teach dance - she shapes her students as sadhaks of dance. She wants every small child in the world to find in dance the stuff of life. Do not dance for dance alone; become a flag of living, and carry the news of a new age.',
     'quote.eyebrow': 'The path',
     'quote.text': '“The first step knows nothing. <em>The last step is known.</em>”',
     'quote.footer': 'Kathak is the thread between.',
@@ -276,26 +276,26 @@ const pathCopy = {
   },
   hi: {
     'hero.eyebrow': '<span></span>कथक · गुरुकुल · यात्रा<span></span>',
-    'hero.lead': 'भविष्य जाने बिना ही वह कथक से प्रेम कर बैठती है। चढ़ाई-उतराई पार कर लड़की पहुँचती है एक नाम के सामने — श्री नृत्यदीक्षालय। गुरु, घुंघरू, ताल और लय ही बन जाते हैं उसके साल भर के काम।',
+    'hero.lead': 'भविष्य जाने बिना ही वह कथक से प्रेम कर बैठती है। चढ़ाई-उतराई पार कर लड़की पहुँचती है एक नाम के सामने - श्री नृत्यदीक्षालय। गुरु, घुंघरू, ताल और लय ही बन जाते हैं उसके साल भर के काम।',
     'hero.ctaJourney': 'यात्रा पर चलें',
     'hero.ctaGurukul': 'गुरुकुल में आएँ',
     'journey.meta1': 'सात चरणों की यात्रा',
     'journey.meta2': 'चलने के लिए स्क्रॉल करें',
     'journey.skip': 'कहानी छोड़ें',
     'story.1.title': 'एक सुर, <em>जिसका नाम नहीं</em>',
-    'story.1.body': 'भविष्य जाने बिना ही वह कथक से प्रेम कर बैठती है। वह अपने जीवन को एक सुर में बाँधना चाहती है — उस सुर का नाम नहीं जानती, किस ताल में बजता है वह भी नहीं, चलने का रास्ता भी अनजाना है। वह बस जानती है कि वह सुर उसे भर देता है। चलना यहीं से शुरू होता है।',
+    'story.1.body': 'भविष्य जाने बिना ही वह कथक से प्रेम कर बैठती है। वह अपने जीवन को एक सुर में बाँधना चाहती है - उस सुर का नाम नहीं जानती, किस ताल में बजता है वह भी नहीं, चलने का रास्ता भी अनजाना है। वह बस जानती है कि वह सुर उसे भर देता है। चलना यहीं से शुरू होता है।',
     'story.2.title': 'घुंघरू की <em>माला</em>',
-    'story.2.body': 'उस सुर की खोज में चलते-चलते उसे घुंघरुओं का एक गुच्छा मिलता है। सब मिलकर बजें तो सुर बनता है, अलग-अलग कान को भाते नहीं। एक डोरी में घुंघरुओं की माला बँधी। पैरों में बँधे घुंघरू कहानियाँ सुनाने लगे। उसे नाचना अच्छा लगा, नृत्य से प्रेम हुआ, अभिनय सीखा — धीरे-धीरे वह नर्तकी बनने के पथ पर चल पड़ी।',
+    'story.2.body': 'उस सुर की खोज में चलते-चलते उसे घुंघरुओं का एक गुच्छा मिलता है। सब मिलकर बजें तो सुर बनता है, अलग-अलग कान को भाते नहीं। एक डोरी में घुंघरुओं की माला बँधी। पैरों में बँधे घुंघरू कहानियाँ सुनाने लगे। उसे नाचना अच्छा लगा, नृत्य से प्रेम हुआ, अभिनय सीखा - धीरे-धीरे वह नर्तकी बनने के पथ पर चल पड़ी।',
     'story.3.title': 'पहली <em>ताल</em>',
     'story.3.body': 'उसने घुंघरू को देवता-सा सम्मान देना सीखा। पर पैरों में छंद कैसे उपजे? ताल के बिना सुर कैसे हो? तबले के बोलों पर घुंघरू को साधना सिखाने लगी वह। और तब...',
     'story.4.title': 'पहली <em>मुलाक़ात</em>',
-    'story.4.body': 'फिर हुई उसकी गुरु से मुलाक़ात। घुंघरू के प्रति उसका प्रेम अनुशासन में ढलने लगा। गुरु की तालीम में घुंघरू भी शृंखलाबद्ध बजे, और जो वह कहना चाहती थी वह पैरों की लय में कहना सीख गई। कठिन साधना शुरू हुई। उसने समझा — शिखर तक पहुँचने का कोई शॉर्टकट नहीं, बस एक लंबी, अथक चाल।',
+    'story.4.body': 'फिर हुई उसकी गुरु से मुलाक़ात। घुंघरू के प्रति उसका प्रेम अनुशासन में ढलने लगा। गुरु की तालीम में घुंघरू भी शृंखलाबद्ध बजे, और जो वह कहना चाहती थी वह पैरों की लय में कहना सीख गई। कठिन साधना शुरू हुई। उसने समझा - शिखर तक पहुँचने का कोई शॉर्टकट नहीं, बस एक लंबी, अथक चाल।',
     'story.5.title': 'बरसों का <em>रियाज़</em>',
-    'story.5.body': 'नाच के कमरे में साल दर साल तालीम। नृत्य-भावना के साथ सोना, नींद से जागते ही फिर वही घुंघरू का बोल। मन पर ताला लगा दिया, फिर भी वह हारती नहीं। शरीर विश्राम माँगता है, फिर भी रियाज़ रुकता नहीं। लक्ष्य स्थिर है — नृत्य जगत में सम्मान के उस पद तक पहुँचना है, जहाँ उसका घुंघरू सफलता का सुर सुनाएगा।',
+    'story.5.body': 'नाच के कमरे में साल दर साल तालीम। नृत्य-भावना के साथ सोना, नींद से जागते ही फिर वही घुंघरू का बोल। मन पर ताला लगा दिया, फिर भी वह हारती नहीं। शरीर विश्राम माँगता है, फिर भी रियाज़ रुकता नहीं। लक्ष्य स्थिर है - नृत्य जगत में सम्मान के उस पद तक पहुँचना है, जहाँ उसका घुंघरू सफलता का सुर सुनाएगा।',
     'story.6.title': 'गुरु की <em>कृपा</em>',
-    'story.6.body': 'वह अपनी गुरु की ओर देखती है। गुरु की उत्तम शिक्षा में वह ढलती जाती है। ईमानदारी से कला ही उसकी साधना की टैगलाइन बन जाती है। वहाँ गुरु का ही नाम है। गुरु से ही हर क़दम सीखती है — और सीखती है कि नृत्य-वृत्त में अनवरत कैसे घूमा जाता है। फिर उसी वृत्त में रहने का आनंद बाँटने के काम में जुट जाती है।',
+    'story.6.body': 'वह अपनी गुरु की ओर देखती है। गुरु की उत्तम शिक्षा में वह ढलती जाती है। ईमानदारी से कला ही उसकी साधना की टैगलाइन बन जाती है। वहाँ गुरु का ही नाम है। गुरु से ही हर क़दम सीखती है - और सीखती है कि नृत्य-वृत्त में अनवरत कैसे घूमा जाता है। फिर उसी वृत्त में रहने का आनंद बाँटने के काम में जुट जाती है।',
     'story.7.title': 'टुशी <em>नस्कर</em>',
-    'story.7.body': 'टुशी नस्कर। कथक नर्तकी। श्री नृत्यदीक्षालय की संस्थापिका और शिक्षिका। वह केवल नृत्य की कक्षा नहीं करातीं — अपने विद्यार्थियों को नृत्य-साधक बनाना चाहती हैं। वह चाहती हैं कि इस दुनिया का हर छोटा बच्चा नृत्य में जीवन का सहारा पाए। केवल नृत्य के लिए नृत्य न करो, जीवन का ध्वज बनो — और युगांतर का समाचार तुम ही ले आओ।',
+    'story.7.body': 'टुशी नस्कर। कथक नर्तकी। श्री नृत्यदीक्षालय की संस्थापिका और शिक्षिका। वह केवल नृत्य की कक्षा नहीं करातीं - अपने विद्यार्थियों को नृत्य-साधक बनाना चाहती हैं। वह चाहती हैं कि इस दुनिया का हर छोटा बच्चा नृत्य में जीवन का सहारा पाए। केवल नृत्य के लिए नृत्य न करो, जीवन का ध्वज बनो - और युगांतर का समाचार तुम ही ले आओ।',
     'quote.eyebrow': 'यात्रा',
     'quote.text': '“पहला क़दम कुछ नहीं जानता। <em>अंतिम क़दम पहचाना जाता है।</em>”',
     'quote.footer': 'कथक बीच की डोर है।',
@@ -321,7 +321,7 @@ const pathCopy = {
   },
   bn: {
     'hero.eyebrow': '<span></span>কথক · গুরুকুল · পথ<span></span>',
-    'hero.lead': 'ভবিষ্যৎ না জেনেই কথক নৃত্যকে ভালোবেসে ফেলে মেয়েটি। চড়াই-উৎরাই পেরিয়ে সে এসে দাঁড়ায় একটি নামের সামনে — শ্রী নৃত্যদীক্ষালয়। গুরু, ঘুঙুর, তাল, লয়ই হয়ে ওঠে তার সারাবছরের কাজ।',
+    'hero.lead': 'ভবিষ্যৎ না জেনেই কথক নৃত্যকে ভালোবেসে ফেলে মেয়েটি। চড়াই-উৎরাই পেরিয়ে সে এসে দাঁড়ায় একটি নামের সামনে - শ্রী নৃত্যদীক্ষালয়। গুরু, ঘুঙুর, তাল, লয়ই হয়ে ওঠে তার সারাবছরের কাজ।',
     'hero.ctaJourney': 'পথে চলুন',
     'hero.ctaGurukul': 'গুরুকুলে আসুন',
     'journey.meta1': 'সাত ধাপের পথ',
@@ -334,9 +334,9 @@ const pathCopy = {
     'story.3.title': 'প্রথম <em>তাল</em>',
     'story.3.body': 'ঘুঙুরকে দেবতাজ্ঞানে শ্রদ্ধা করতে শিখল সে। কিন্তু পায়ে ছন্দ তুলবে কী করে? তালে বাজলেই তো হবে সুর। তবলার বোলে আস্তে আস্তে ঘুঙুরকে পোষ মানাতে চায় মেয়েটি। এতএব...',
     'story.4.title': 'গুরুর <em>দেখা</em>',
-    'story.4.body': 'তার গুরুর সঙ্গে দেখা। ঘুঙুরের প্রতি ভালোবাসা গুছিয়ে নিতে শিখল সে। গুরুর তালিমে ঘুঙুরও বাজল শৃঙ্খলায়। যা বলতে চায়, তালে-বোলে ধীরে ধীরে তা বলতে শিখল পায়ের ছন্দে। কঠিন এক সাধনা গুরুর কাছে। মেয়েটি বুঝতে শিখল, শিখরে ওঠার শর্টকাট কোনো পথ নেই — ক্লান্তিহীন দীর্ঘ হাঁটা।',
+    'story.4.body': 'তার গুরুর সঙ্গে দেখা। ঘুঙুরের প্রতি ভালোবাসা গুছিয়ে নিতে শিখল সে। গুরুর তালিমে ঘুঙুরও বাজল শৃঙ্খলায়। যা বলতে চায়, তালে-বোলে ধীরে ধীরে তা বলতে শিখল পায়ের ছন্দে। কঠিন এক সাধনা গুরুর কাছে। মেয়েটি বুঝতে শিখল, শিখরে ওঠার শর্টকাট কোনো পথ নেই - ক্লান্তিহীন দীর্ঘ হাঁটা।',
     'story.5.title': 'বছরের <em>রেওয়াজ</em>',
-    'story.5.body': 'নাচের ঘরে বছরের পর বছর তালিম। নৃত্যভাবনা নিয়ে ঘুমোতে যাওয়া, ঘুম থেকে উঠেও সেই ঘুঙুরের বোল। মগজে কারফিউ লাগিয়ে দেয়, তবু দমে না মেয়েটি। শরীর বিশ্রাম চায়, তবু রেওয়াজ থামায় না সে। লক্ষ্য যে স্থির — নৃত্য জগতে সম্মানের জায়গায় পৌঁছাতেই হবে, যেখানে তার ঘুঙুর সাফল্যের সুর শোনাতে বাধ্য হবে।',
+    'story.5.body': 'নাচের ঘরে বছরের পর বছর তালিম। নৃত্যভাবনা নিয়ে ঘুমোতে যাওয়া, ঘুম থেকে উঠেও সেই ঘুঙুরের বোল। মগজে কারফিউ লাগিয়ে দেয়, তবু দমে না মেয়েটি। শরীর বিশ্রাম চায়, তবু রেওয়াজ থামায় না সে। লক্ষ্য যে স্থির - নৃত্য জগতে সম্মানের জায়গায় পৌঁছাতেই হবে, যেখানে তার ঘুঙুর সাফল্যের সুর শোনাতে বাধ্য হবে।',
     'story.6.title': 'গুরুর <em>কৃপা</em>',
     'story.6.body': 'সে তার গুরুর দিকে তাকায়। গড়ে ওঠে গুরুর সু-শিক্ষায়। সততার সঙ্গে শিল্প হয়ে ওঠে তার সাধনার ট্যাগ লাইন। সেখানেই গুরুর নামই সব। গুরুর কাছ থেকেই শেখে প্রতিটি পদক্ষেপ। শিখে নেয় কীভাবে নৃত্যের বৃত্তে অবিরাম ঘোরা যায়। আর তারপর সেই বৃত্তে থাকার সুখানুভূতি ছড়িয়ে দেওয়ার কাজে নেমে পড়ে মেয়েটি।',
     'story.7.title': 'টুসি <em>নস্কর</em>',
@@ -660,11 +660,18 @@ const siteNav = document.getElementById('siteNav');
 const journey = document.querySelector('.journey');
 const scenes = Array.from(document.querySelectorAll('.scene'));
 const progressTicks = Array.from(document.querySelectorAll('.journey__progress span'));
+let lastScrollY = window.scrollY;
 let scrollQueued = false;
 
 function updateOnScroll() {
-  const y = window.scrollY;
+  const y = Math.max(0, window.scrollY);
   header.classList.toggle('is-scrolled', y > 32);
+
+  if (!document.body.classList.contains('menu-open')) {
+    if (y > lastScrollY + 6 && y > 140) header.classList.add('is-hidden');
+    else if (y < lastScrollY - 6 || y <= 80) header.classList.remove('is-hidden');
+  }
+  lastScrollY = y;
 
   if (journey && scenes.length) {
     const rect = journey.getBoundingClientRect();

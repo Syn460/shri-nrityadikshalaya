@@ -357,7 +357,18 @@ button {
   transition:
     background .5s var(--ease),
     border-color .5s var(--ease),
-    padding .5s var(--ease);
+    padding .5s var(--ease),
+    transform .5s var(--ease);
+  will-change: transform;
+}
+
+.site-header.is-hidden {
+  transform: translateY(-105%);
+}
+
+.site-header:has(:focus-visible),
+body.menu-open .site-header {
+  transform: translateY(0);
 }
 
 .site-header.is-scrolled,
@@ -3211,7 +3222,8 @@ body.menu-open .menu-button span:last-child {
   }
 
   .journey__meta {
-    top: 5.5rem;
+    top: 6.4rem;
+    color: rgba(242, 230, 210, .56);
   }
 
   .journey__progress {
@@ -3236,7 +3248,7 @@ body.menu-open .menu-button span:last-child {
   }
 
   .journey__skip {
-    top: 5.35rem;
+    top: 6.2rem;
     display: inline-block;
   }
 
@@ -3500,9 +3512,10 @@ body.menu-open .menu-button span:last-child {
   }
 
   .journey__meta {
-    top: 5.2rem;
-    font-size: .48rem;
+    top: 6.4rem;
+    font-size: .5rem;
     letter-spacing: .2em;
+    color: rgba(242, 230, 210, .6);
   }
 
   .journey__meta span:last-child {
