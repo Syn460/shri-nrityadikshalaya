@@ -818,6 +818,36 @@ document.querySelectorAll('[data-fallback-image]').forEach((image) => {
 });
 
 /* ---------------------------------------------------------
+   Browser deterrents (casual protection only)
+   --------------------------------------------------------- */
+
+const blockedCombo = (event) => {
+  const key = event.key.toLowerCase();
+  if (event.key === 'F12') return true;
+  if ((event.ctrlKey || event.metaKey) && event.shiftKey && ['i', 'j', 'c'].includes(key)) return true;
+  if ((event.ctrlKey || event.metaKey) && key === 'u') return true;
+  if (event.metaKey && event.altKey && ['i', 'j', 'c', 'u'].includes(key)) return true;
+  return false;
+};
+
+document.addEventListener('keydown', (event) => {
+  if (blockedCombo(event)) {
+    event.preventDefault();
+    event.stopPropagation();
+  }
+}, true);
+
+document.addEventListener('contextmenu', (event) => {
+  event.preventDefault();
+});
+
+document.addEventListener('dragstart', (event) => {
+  if (event.target instanceof Element && event.target.closest('img')) {
+    event.preventDefault();
+  }
+});
+
+/* ---------------------------------------------------------
    Housekeeping
    --------------------------------------------------------- */
 

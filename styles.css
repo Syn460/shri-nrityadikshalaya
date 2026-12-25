@@ -415,6 +415,11 @@ body.menu-open .scroll-logo {
   pointer-events: none;
 }
 
+img {
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
+}
+
 .brand {
   display: inline-flex;
   align-items: center;
