@@ -378,7 +378,7 @@ const pathCopy = {
     'centres.title': 'তিনটি কেন্দ্র.<br><em>একটি গুরুকুল.</em>',
     'centres.main': 'প্রধান শাখা',
     'centres.branch': 'প্রশিক্ষণ কেন্দ্র',
-    'centres.1.name': 'কোঁচকি',
+    'centres.1.name': 'কৌনচৌকি',
     'centres.1.sub': 'সারদা গার্ডেন',
     'centres.2.name': 'নিউ টাউন',
     'centres.3.name': 'গড়িয়াহাট',
