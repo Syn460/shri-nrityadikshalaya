@@ -828,6 +828,63 @@ body.menu-open .menu-button span:last-child {
   background: rgba(201, 161, 90, .1);
 }
 
+.hero__figure {
+  display: none;
+  position: absolute;
+  bottom: 2.6rem;
+  left: 50%;
+  z-index: 1;
+  align-items: flex-end;
+  justify-content: center;
+  width: min(72vw, 260px);
+  height: 150px;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.hero__figure-glow {
+  position: absolute;
+  bottom: -12%;
+  left: 50%;
+  width: 96%;
+  height: 86%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at 50% 60%, rgba(201, 161, 90, .24), transparent 68%);
+  filter: blur(8px);
+  transform: translateX(-50%);
+}
+
+.hero__figure-ring {
+  position: absolute;
+  bottom: 2px;
+  left: 50%;
+  width: min(56vw, 200px);
+  aspect-ratio: 2.5 / 1;
+  border: 1px solid rgba(201, 161, 90, .32);
+  border-radius: 50%;
+  transform: translateX(-50%);
+}
+
+.hero__figure-floor {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(201, 161, 90, .55), transparent);
+  transform: translateX(-50%);
+}
+
+.hero__dancer {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  width: auto;
+  filter: drop-shadow(0 10px 22px rgba(0, 0, 0, .45));
+  transform-origin: bottom center;
+  animation: sway 6s ease-in-out infinite;
+}
+
 .hero__foot {
   position: absolute;
   right: var(--gutter);
@@ -3119,6 +3176,25 @@ body.menu-open .menu-button span:last-child {
 
   .hero {
     padding-top: 7.5rem;
+    padding-bottom: 12.5rem;
+    place-items: start center;
+  }
+
+  .hero__content {
+    margin-top: max(0rem, calc((100svh - 44rem) / 2));
+  }
+
+  .hero__figure {
+    display: flex;
+  }
+
+  .hero__arch {
+    width: min(92vw, 1040px);
+    border-color: rgba(201, 161, 90, .26);
+  }
+
+  .hero__arch::before {
+    border-color: rgba(201, 161, 90, .14);
   }
 
   .hero__foot {
@@ -3377,6 +3453,10 @@ body.menu-open .menu-button span:last-child {
     padding-bottom: 6rem;
   }
 
+  .hero__mandala {
+    opacity: .2;
+  }
+
   .eyebrow {
     gap: .6rem;
     font-size: .5rem;
@@ -3430,13 +3510,14 @@ body.menu-open .menu-button span:last-child {
   }
 
   .scene {
-    padding-top: 6rem;
-    padding-bottom: 4.6rem;
+    gap: 1rem;
+    padding-top: 5.4rem;
+    padding-bottom: 4.4rem;
   }
 
   .scene__art {
-    height: 38vh;
-    min-height: 200px;
+    height: 40vh;
+    min-height: 210px;
   }
 
   .scene__count {
@@ -3476,7 +3557,13 @@ body.menu-open .menu-button span:last-child {
   }
 
   .dance {
-    width: min(37vh, 310px);
+    width: min(76vw, 320px);
+    height: min(76vw, 320px);
+    aspect-ratio: auto;
+  }
+
+  .dancer--main {
+    height: 86%;
   }
 
   .dance__bol {
@@ -3484,16 +3571,24 @@ body.menu-open .menu-button span:last-child {
   }
 
   .stage {
-    width: min(38vh, 320px);
-    height: min(36vh, 300px);
+    width: min(78vw, 320px);
+    height: min(34vh, 280px);
+  }
+
+  .dancer--stage {
+    height: 72%;
   }
 
   .finding {
-    width: min(37vh, 310px);
+    width: min(76vw, 330px);
   }
 
   .finding__girl {
-    height: 33vh;
+    height: min(36vh, 300px);
+  }
+
+  .finding__ghungroo {
+    width: 74px;
   }
 
   .anklet-pair {
@@ -3501,7 +3596,7 @@ body.menu-open .menu-button span:last-child {
   }
 
   .anklet-pair .anklet {
-    --size: min(21vh, 40vw, 170px);
+    --size: min(22vh, 38vw, 160px);
   }
 
   .anklet-pair .anklet__bell {
@@ -3515,16 +3610,16 @@ body.menu-open .menu-button span:last-child {
   }
 
   .curiosity {
-    width: min(36vh, 320px);
+    width: min(76vw, 330px);
   }
 
   .guru-meeting {
-    width: min(38vh, 330px);
-    height: 34vh;
+    width: min(78vw, 340px);
+    height: min(34vh, 270px);
   }
 
   .learning {
-    width: min(36vh, 310px);
+    width: min(76vw, 320px);
   }
 
   .meet__logo-altar {
@@ -3603,6 +3698,21 @@ body.menu-open .menu-button span:last-child {
 }
 
 @media (max-height: 700px) and (max-width: 860px) {
+  .hero {
+    padding-top: 6.5rem;
+    padding-bottom: 9.5rem;
+  }
+
+  .hero__content {
+    margin-top: 0;
+  }
+
+  .hero__figure {
+    bottom: 2.4rem;
+    height: 88px;
+    width: min(44vw, 170px);
+  }
+
   .scene {
     padding-top: 5.4rem;
     padding-bottom: 4.2rem;
@@ -3638,24 +3748,34 @@ body.menu-open .menu-button span:last-child {
   }
 
   .dance {
-    width: min(33vh, 290px);
+    width: min(30vh, 200px);
+    height: min(30vh, 200px);
+    aspect-ratio: auto;
   }
 
   .stage {
-    width: min(34vh, 300px);
-    height: min(31vh, 270px);
+    width: min(46vw, 280px);
+    height: min(30vh, 240px);
+  }
+
+  .dancer--stage {
+    height: 70%;
   }
 
   .finding {
-    width: min(28vh, 260px);
+    width: min(48vw, 270px);
   }
 
   .finding__girl {
-    height: 25vh;
+    height: min(30vh, 215px);
+  }
+
+  .finding__ghungroo {
+    width: 64px;
   }
 
   .anklet-pair .anklet {
-    --size: min(16vh, 34vw, 120px);
+    --size: min(18vh, 34vw, 130px);
   }
 
   .anklet-pair .anklet__bell {
@@ -3665,16 +3785,16 @@ body.menu-open .menu-button span:last-child {
   }
 
   .curiosity {
-    width: min(28vh, 270px);
+    width: min(46vw, 270px);
   }
 
   .guru-meeting {
-    width: min(29vh, 280px);
-    height: 26vh;
+    width: min(48vw, 290px);
+    height: min(30vh, 230px);
   }
 
   .learning {
-    width: min(28vh, 260px);
+    width: min(46vw, 270px);
   }
 
   .journey__progress {
