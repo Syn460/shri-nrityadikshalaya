@@ -2565,16 +2565,6 @@ body.menu-open .menu-button span:last-child {
   color: var(--gold-bright);
 }
 
-.meet__contact address {
-  max-width: 42ch;
-  margin: .3rem 0 0;
-  font-family: var(--sans);
-  font-size: .78rem;
-  font-style: normal;
-  line-height: 1.7;
-  color: rgba(242, 230, 210, .46);
-}
-
 /* =========================================================
    Gurukul
    ========================================================= */
