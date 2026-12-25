@@ -381,6 +381,40 @@ body.menu-open .site-header {
   backdrop-filter: blur(16px);
 }
 
+.scroll-logo {
+  position: fixed;
+  top: 2rem;
+  left: 50%;
+  z-index: 58;
+  display: block;
+  height: 46px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translate(-50%, -14px);
+  transition: opacity .45s var(--ease), transform .45s var(--ease), visibility .45s;
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, .55)) drop-shadow(0 0 12px rgba(201, 161, 90, .14));
+}
+
+.scroll-logo img {
+  display: block;
+  height: 100%;
+  width: auto;
+}
+
+.scroll-logo.is-visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translate(-50%, 0);
+}
+
+body.menu-open .scroll-logo {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
 .brand {
   display: inline-flex;
   align-items: center;
@@ -2837,6 +2871,136 @@ body.menu-open .menu-button span:last-child {
 }
 
 /* =========================================================
+   Training centres
+   ========================================================= */
+
+.centres {
+  padding: clamp(4.5rem, 9vw, 8rem) var(--gutter);
+  background: linear-gradient(180deg, var(--parchment-deep), var(--parchment));
+  color: var(--text);
+}
+
+.centres__head {
+  max-width: 1200px;
+  margin: 0 auto clamp(2.2rem, 4vw, 3.4rem);
+}
+
+.centres__head h2 {
+  margin: .9rem 0 0;
+  font-family: var(--serif);
+  font-size: clamp(2.8rem, 6vw, 5rem);
+  font-weight: 400;
+  line-height: .94;
+  letter-spacing: -.03em;
+}
+
+.centres__head h2 em {
+  color: var(--maroon);
+}
+
+.centres__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  max-width: 1200px;
+  margin: 0 auto;
+  border: 1px solid rgba(36, 23, 19, .16);
+  background: rgba(36, 23, 19, .16);
+}
+
+.centre-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 190px;
+  padding: clamp(1.5rem, 3vw, 2.4rem);
+  background: var(--parchment);
+}
+
+.centre-card--main {
+  background: var(--maroon);
+  color: var(--parchment);
+}
+
+.centre-card__badge {
+  margin-bottom: 1.2rem;
+  font-family: var(--sans);
+  font-size: .54rem;
+  letter-spacing: .24em;
+  text-transform: uppercase;
+  color: var(--maroon);
+}
+
+.centre-card--main .centre-card__badge {
+  color: var(--gold-bright);
+}
+
+.centre-card h3 {
+  margin: 0 0 .5rem;
+  font-family: var(--serif);
+  font-size: clamp(2rem, 3.4vw, 2.9rem);
+  font-weight: 400;
+  line-height: 1;
+}
+
+.centre-card p {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: .88rem;
+  font-weight: 300;
+  line-height: 1.7;
+  color: #6b5747;
+}
+
+.centre-card--main p {
+  color: rgba(242, 230, 210, .8);
+}
+
+.centre-card__link {
+  display: inline-block;
+  margin-top: auto;
+  padding-top: 1.4rem;
+  padding-bottom: .25rem;
+  border-bottom: 1px solid rgba(95, 31, 37, .35);
+  font-family: var(--sans);
+  font-size: .56rem;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--maroon);
+  transition: color .3s, border-color .3s;
+}
+
+.centre-card__link:hover {
+  color: var(--text);
+  border-color: var(--text);
+}
+
+.centre-card--main .centre-card__link {
+  color: var(--gold-bright);
+  border-color: rgba(230, 193, 132, .4);
+}
+
+.centre-card--main .centre-card__link:hover {
+  color: var(--parchment);
+  border-color: var(--parchment);
+}
+
+.centres__note {
+  max-width: 1200px;
+  margin: 1.4rem auto 0;
+  font-family: var(--sans);
+  font-size: .75rem;
+  font-weight: 300;
+  letter-spacing: .04em;
+  color: #5f4c3e;
+}
+
+.centres__note a {
+  color: var(--maroon);
+  text-underline-offset: .25em;
+}
+
+/* =========================================================
    Invitation
    ========================================================= */
 
@@ -3368,6 +3532,14 @@ body.menu-open .menu-button span:last-child {
     min-height: 0;
   }
 
+  .centres__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .centre-card {
+    min-height: 0;
+  }
+
   .pillar,
   .pillar:first-child {
     position: relative;
@@ -3465,6 +3637,11 @@ body.menu-open .menu-button span:last-child {
 
   .hero__mandala {
     opacity: .2;
+  }
+
+  .scroll-logo {
+    top: 1.9rem;
+    height: 42px;
   }
 
   .eyebrow {

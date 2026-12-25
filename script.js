@@ -265,6 +265,16 @@ const pathCopy = {
     'quote.footer': 'Kathak is the thread between.',
     'quote.note': 'From the first ghungroo to the stage. From the stage back to the floor.',
     'quote.cta': 'Begin the path',
+    'centres.eyebrow': 'Training Centres',
+    'centres.title': 'Three centres.<br><em>One gurukul.</em>',
+    'centres.main': 'Main Branch',
+    'centres.branch': 'Training Centre',
+    'centres.1.name': 'Konchowki',
+    'centres.1.sub': 'Sarada Garden',
+    'centres.2.name': 'New Town',
+    'centres.3.name': 'Gariahat',
+    'centres.directions': 'View on map',
+    'centres.note': 'For batch details at each centre, call or WhatsApp <a href="tel:+919748043306">+91 97480 43306</a>.',
     'gurukul.title': 'A path.<br><em>Not a promise.</em>',
     'gurukul.lead': 'Kathak is a classical path: rhythm, expression, story. You are not born into it. You begin it.',
     'trainer.body': 'Kathak dancer, disciple of Vidushi Smt Sayanee Chavda, and the main Kathak trainer at Shri Nrityadikshalaya. Her own path moves from a first pair of ghungroo to the stage, and back into the classroom.',
@@ -309,6 +319,16 @@ const pathCopy = {
     'classes.3.title': 'मंच',
     'classes.3.body': 'रंगमंचीय प्रस्तुति, इम्प्रोवाइज़ेशन, और परफ़ॉर्मेंस।',
     'classes.note': 'बैच समय, फ़ीस, और ट्रायल क्लास के लिए कॉल या WhatsApp करें: <a href="tel:+919748043306">+91 97480 43306</a>।',
+    'centres.eyebrow': 'प्रशिक्षण केंद्र',
+    'centres.title': 'तीन केंद्र.<br><em>एक गुरुकुल.</em>',
+    'centres.main': 'मुख्य शाखा',
+    'centres.branch': 'प्रशिक्षण केंद्र',
+    'centres.1.name': 'कोंचोकी',
+    'centres.1.sub': 'सारदा गार्डन',
+    'centres.2.name': 'न्यू टाउन',
+    'centres.3.name': 'गड़ियाहाट',
+    'centres.directions': 'मैप पर देखें',
+    'centres.note': 'हर केंद्र पर बैच की जानकारी के लिए कॉल या WhatsApp करें: <a href="tel:+919748043306">+91 97480 43306</a>।',
     'quote.cta': 'यात्रा शुरू करें',
     'gurukul.title': 'एक रास्ता.<br><em>कोई वादा नहीं.</em>',
     'gurukul.lead': 'कथक एक शास्त्रीय रास्ता है: लय, भाव, कथा। इसमें जन्म नहीं लेना होता। इसे शुरू करना होता है।',
@@ -354,6 +374,16 @@ const pathCopy = {
     'classes.3.title': 'মঞ্চ',
     'classes.3.body': 'রেপার্টরি, ইম্প্রোভাইজেশন, এবং পরিবেশনা।',
     'classes.note': 'ব্যাচের সময়, ফি, এবং ট্রায়াল ক্লাসের জন্য কল বা WhatsApp করুন: <a href="tel:+919748043306">+91 97480 43306</a>।',
+    'centres.eyebrow': 'প্রশিক্ষণ কেন্দ্র',
+    'centres.title': 'তিনটি কেন্দ্র.<br><em>একটি গুরুকুল.</em>',
+    'centres.main': 'প্রধান শাখা',
+    'centres.branch': 'প্রশিক্ষণ কেন্দ্র',
+    'centres.1.name': 'কোঁচকি',
+    'centres.1.sub': 'সারদা গার্ডেন',
+    'centres.2.name': 'নিউ টাউন',
+    'centres.3.name': 'গড়িয়াহাট',
+    'centres.directions': 'ম্যাপে দেখুন',
+    'centres.note': 'প্রতিটি কেন্দ্রে ব্যাচের তথ্যের জন্য কল বা WhatsApp করুন: <a href="tel:+919748043306">+91 97480 43306</a>।',
     'quote.cta': 'পথ শুরু করুন',
     'gurukul.title': 'একটি পথ.<br><em>কোনো প্রতিশ্রুতি নয়.</em>',
     'gurukul.lead': 'কথক একটি শাস্ত্রীয় পথ: লয়, ভাব, কথা। এতে জন্ম নিতে হয় না। এটি শুরু করতে হয়।',
@@ -425,6 +455,16 @@ const i18nBindings = [
   { sel: '.class-card:nth-child(3) h3', key: 'classes.3.title' },
   { sel: '.class-card:nth-child(3) p', key: 'classes.3.body' },
   { sel: '.classes__note', key: 'classes.note', html: true },
+  { sel: '.centres .eyebrow', key: 'centres.eyebrow' },
+  { sel: '.centres__head h2', key: 'centres.title', html: true },
+  { sel: '.centre-card--main .centre-card__badge', key: 'centres.main' },
+  { sel: '.centre-card--main h3', key: 'centres.1.name' },
+  { sel: '.centre-card--main p', key: 'centres.1.sub' },
+  { sel: '.centre-card:not(.centre-card--main) .centre-card__badge', key: 'centres.branch' },
+  { sel: '.centre-card:nth-child(2) h3', key: 'centres.2.name' },
+  { sel: '.centre-card:nth-child(3) h3', key: 'centres.3.name' },
+  { sel: '.centre-card__link', key: 'centres.directions' },
+  { sel: '.centres__note', key: 'centres.note', html: true },
   { sel: '.quote blockquote p', key: 'quote.text', html: true },
   { sel: '.quote blockquote footer', key: 'quote.footer' },
   { sel: '.quote__eyebrow', key: 'quote.eyebrow' },
@@ -655,6 +695,7 @@ document.querySelectorAll('[data-anklet-bells]').forEach((host) => {
    --------------------------------------------------------- */
 
 const header = document.getElementById('siteHeader');
+const scrollLogo = document.getElementById('scrollLogo');
 const menuButton = document.getElementById('menuButton');
 const siteNav = document.getElementById('siteNav');
 const journey = document.querySelector('.journey');
@@ -667,14 +708,30 @@ function updateOnScroll() {
   const y = Math.max(0, window.scrollY);
   header.classList.toggle('is-scrolled', y > 32);
 
+  const rect = journey ? journey.getBoundingClientRect() : null;
+  const inStory = !!rect && rect.top <= 0 && rect.bottom >= window.innerHeight;
+
   if (!document.body.classList.contains('menu-open')) {
-    if (y > lastScrollY + 6 && y > 140) header.classList.add('is-hidden');
-    else if (y < lastScrollY - 6 || y <= 80) header.classList.remove('is-hidden');
+    const goingDown = y > lastScrollY + 6 && y > 140;
+    const goingUp = y < lastScrollY - 6 || y <= 80;
+
+    if (inStory && goingDown) {
+      header.classList.add('is-hidden');
+      if (scrollLogo) {
+        scrollLogo.classList.add('is-visible');
+        scrollLogo.removeAttribute('inert');
+      }
+    } else if (!inStory || goingUp) {
+      header.classList.remove('is-hidden');
+      if (scrollLogo) {
+        scrollLogo.classList.remove('is-visible');
+        scrollLogo.setAttribute('inert', '');
+      }
+    }
   }
   lastScrollY = y;
 
   if (journey && scenes.length) {
-    const rect = journey.getBoundingClientRect();
     const travel = journey.offsetHeight - window.innerHeight;
     const passed = Math.min(Math.max(-rect.top, 0), Math.max(travel, 1));
     const progress = travel > 0 ? passed / travel : 0;
